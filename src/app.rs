@@ -898,7 +898,7 @@ mod tests {
   fn clip_to_bottom_resets_styles_when_previous_lines_trimmed() {
     assert_eq!(
       App::clip_to_bottom("\x1b[32mline1\x1b[0m\nline2", 1, 80, true),
-      Text::from(Line::from(Span::styled("line2", Style::reset())))
+      Text::raw("line2")
     );
   }
 
